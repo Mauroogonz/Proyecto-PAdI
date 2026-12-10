@@ -21,8 +21,6 @@ Google Drive con estos archivos en la raíz de `MyDrive`:
 1. Abrir `Proyecto_PAdI.ipynb` en Colab con GPU T4 y ejecutar las celdas en orden.
 2. Abrir `Anomalib_PAdI.ipynb` en Colab con GPU T4 y ejecutar las celdas en orden.
 
-Si la sesión se reinicia, volver a ejecutar la sección *Entorno y datos* y las celdas de definición de funciones antes de seguir.
-
 ## Resultados
 
 Los CSV se guardan en `MyDrive`.
